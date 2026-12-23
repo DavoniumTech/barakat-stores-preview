@@ -1,9 +1,19 @@
 # Barakat Stores — Website Concept
 
-Independent website concept for Barakat Stores, Rijiyar Zaki, Kano. Built with HTML5, CSS3, vanilla JavaScript, Three.js and Babylon.js.
+An independent website concept for **Barakat Stores, Rijiyar Zaki, Kano**. Built with HTML5, CSS3, vanilla JavaScript, Three.js and Babylon.js.
 
-## Add store photographs
-Place approved photographs in assets/images/ and replace the labelled photo-slot elements in index.html. Suggested files: store-front.jpg, store-interior.jpg, fresh-produce.jpg, groceries.jpg, household.jpg, shopping.jpg and featured-products.jpg.
+## Preview
+https://davoniumtech.github.io/barakat-stores-preview/#home
 
-## Important
-This is a concept preview, not an official store website. Confirm exact address, hours, phone, product range, delivery details, social links and image permissions with management before publishing.
+## Image assets
+The `assets/` folder contains four real JPEG image files used by the website:
+
+- `grocery-aisle.jpg` — supermarket aisle imagery
+- `fresh-fruit.jpg` — fruit display imagery
+- `fresh-produce.jpg` — fresh vegetables and produce imagery
+- `market-produce.jpg` — household and grocery essentials imagery
+
+These are **illustrative concept images**, not photographs of Barakat Stores' actual Rijiyar Zaki branch. Replace them with photographs approved by store management before presenting the site as a factual depiction of the premises or product range.
+
+## Before launch
+Confirm the exact address, opening hours, phone number, product range, delivery details, social links and image permissions with management. This is a proposal/preview, not an official store website.
