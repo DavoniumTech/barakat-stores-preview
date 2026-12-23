@@ -12,5 +12,4 @@ const photos=[
 ['.g3','assets/market-produce.jpg','Fresh market produce'],
 ['.g4','assets/fresh-produce.jpg','Vegetable selection']];
 photos.forEach(([selector,src,alt])=>{const el=document.querySelector(selector);if(!el)return;const img=document.createElement('img');img.src=src;img.alt=alt;img.loading=selector==='.hero-photo'?'eager':'lazy';img.decoding='async';img.onerror=()=>{img.remove();el.classList.remove('has-photo')};el.prepend(img);el.classList.add('has-photo')});
-document.querySelectorAll('.photo-slot').forEach(p=>p.setAttribute('role','img'));
 })();
