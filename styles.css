@@ -2,12 +2,12 @@
 /* Visual polish and illustrative photography */
 .preview-note{display:inline-flex;align-items:center;gap:7px;margin-top:15px;padding:8px 11px;border:1px solid #d9e7df;border-radius:30px;background:#ffffffb8;color:#648174;font-size:9px;font-weight:700;letter-spacing:.15px}
 .photo-slot{isolation:isolate}
-.photo-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;transition:transform .65s cubic-bezier(.2,.7,.2,1);filter:saturate(1.08)}
+.photo-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .65s cubic-bezier(.2,.7,.2,1);filter:saturate(1.08)}
 .photo-slot:hover img{transform:scale(1.055)}
 .photo-slot.has-photo{border:0;color:white;text-shadow:0 2px 12px #0009}
-.photo-slot.has-photo:before{inset:0;width:auto;height:auto;border:0;border-radius:inherit;background:linear-gradient(180deg,#071b2510 35%,#071b2599);z-index:0}
+.photo-slot.has-photo:before{inset:0;width:auto;height:auto;border:0;border-radius:inherit;background:linear-gradient(180deg,#071b2510 35%,#071b2599);z-index:1}
 .photo-slot.has-photo:after{display:none}
-.photo-slot.has-photo b,.photo-slot.has-photo small{position:relative;z-index:1;color:white}
+.photo-slot.has-photo b,.photo-slot.has-photo small{position:relative;z-index:2;color:white}
 .photo-slot.has-photo b{padding:7px 10px;border:1px solid #ffffff80;border-radius:30px;background:#102a4350;backdrop-filter:blur(7px)}
 .photo-slot.has-photo small{font-size:9px}
 .hero-photo img{object-position:center}
